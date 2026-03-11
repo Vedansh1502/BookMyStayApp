@@ -1,14 +1,5 @@
-/**
- * Hotel Booking System
- * Use Case 2: Basic Room Types & Static Availability
- *
- * This class initializes different room types and displays
- * their details along with availability information.
- *
- * @author Vedansh
- * @version 2.1
- */
 
+package UC2;
 public class UseCase2RoomInitialization {
 
     public static void main(String[] args) {
