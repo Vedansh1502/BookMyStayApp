@@ -1,4 +1,4 @@
-public class UseCase1HotelBookingApp {
+public class UseCase1BookMyStayApp {
 
     /**
      * The main method is the entry point of the Java application.
